@@ -13,5 +13,5 @@ Para executar este projeto é necessário utilizar:
 - Scikit-learn
 - Seaborn
 
-> **Importante:** O projeto foi desenvolvido e testado utilizando o Python 3.10.11. Versões mais recentes do Python (como 3.13 ou 3.14) podem não ser compatíveis com a versão do TensorFlow utilizada, causando erros durante a instalação das dependências.
+> **Importante:** Este projeto foi desenvolvido e executado originalmente no Google Colab, ambiente que já possui o TensorFlow configurado. Para executar o projeto localmente no Visual Studio Code (VS Code), recomenda-se utilizar o Python 3.10.11, pois essa versão é compatível com o TensorFlow utilizado no projeto. Versões mais recentes do Python podem apresentar problemas na instalação ou compatibilidade das dependências necessárias.
 
